@@ -10,3 +10,4 @@ Author: [Organization Laboratory](https://bitbucket.org/organization-lab/)
 
 - [The problem](https://bitbucket.org/organization-lab/trevize/wiki/The%20problem)
 - [Timeline](https://bitbucket.org/organization-lab/trevize/wiki/Timeline)
+- [Known libraries](known-libs.md)
