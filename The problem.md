@@ -89,6 +89,19 @@ Step2： 用程序的运行时间进行排名，时间越短，排名越优。
 
 由于第一条路径的权重为4，第二条路径的权重为5，所以此时最优解应该1|5|4。
 
+
+# 6 standard i/o
+
+判题时调用可执行程序输入的参数表： 
+
+`your_program xxx/topo.csv xxx/demand.csv xxx/result.csv` 
+
+参数的顺序从左到右为
+
+- topo(图的数据G)
+- demand(需要计算的路径信息:s,t,V')
+- result(计算结果)
+
 ---
 
 运行环境
