@@ -2,12 +2,16 @@
 
 Trevize, an algorithm for Codecraft 2016
 
-Author: [Organization Laboratory](https://bitbucket.org/organization-lab/)
+Author: [Organization Laboratory](https://github.com/organization-lab/)
 
 ---
 
 ## Pages
 
-- [The problem](https://bitbucket.org/organization-lab/trevize/wiki/The%20problem)
-- [Timeline](https://bitbucket.org/organization-lab/trevize/wiki/Timeline)
-- [Known libraries](known-libs.md)
++ Outline
+	- [Timeline](Timeline)
++ Description
+	- [The problem](The-problem)
+	- [Checklist for submission](checklist-for-submission)
++ References
+	- [Known libraries](known-libs)
