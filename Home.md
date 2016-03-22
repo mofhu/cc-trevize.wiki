@@ -14,5 +14,7 @@ Author: [Organization Laboratory](https://github.com/organization-lab/)
 	- [The problem](The-problem)
 	- [Scoring](scoring)
 	- [Checklist for submission](checklist-for-submission)
++ Ranking List
+	- [The ranking list of submissions](https://github.com/mofhu/cc-trevize/wiki/Ranking-List)
 + References
 	- [Known libraries](known-libs)
