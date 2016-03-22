@@ -1,4 +1,4 @@
-### 1. [1cca19f](https://github.com/mofhu/cc-trevize/commit/1cca19f9538d4184b6b0f937c3724feb8539021b) @ 0322.1   
+### 0322.1 [1cca19f](https://github.com/mofhu/cc-trevize/commit/1cca19f9538d4184b6b0f937c3724feb8539021b)     
     Details:  
     sort cost, balance searching-time for each out-edge of start vex  
 
@@ -14,7 +14,7 @@
     9          0        100000000       0.0	
     10         0        100000000       0.0   
 
-### 2.  [f3568de](https://github.com/mofhu/cc-trevize/commit/f3568de6142c80b358ab4c86b5efe04552f7adcb) @ 0319.1  
+### 0319.1  [f3568de](https://github.com/mofhu/cc-trevize/commit/f3568de6142c80b358ab4c86b5efe04552f7adcb)     
     Details:  
     search from v'
 
@@ -29,4 +29,3 @@
     8	       0        100000000       0.0	
     9	       0        0               0.0	
     10         0        100000000       0.0
-
