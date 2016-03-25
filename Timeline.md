@@ -39,9 +39,11 @@
 
 ## Phase 1.2: submission
 
-* 0319(Sat)-0326(Fri)
-* 0327(Sat)-0402(Fri)
-* 0403(Sat)-0411(Fri)
+* 0319(Sat)-0325(Fri)
+    - implementing **faster** algorithm
+* 0326(Sat)-0401(Fri)
+    - QC point: hope enough work to enter Phase 2
+* 0402(Sat)-0411(Mon)
 * (possible extension: 0412-0414)
 
 **0411(Mon): end of Phase 1**
