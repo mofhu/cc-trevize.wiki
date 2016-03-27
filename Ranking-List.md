@@ -1,4 +1,4 @@
-### 0327.5      
+### 0327.5 [86e84eb](https://github.com/gloomymouse/cc-trevize/commit/86e84eb9aa875066b1fccac8998ced85a802741c)      
     Details:     
     1.sort cost, and in V' or not.
       eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
@@ -25,7 +25,7 @@
     14         1109     9900    
     15         0        0  
 
-### 0327.4      
+### 0327.4 [cbef40c](https://github.com/gloomymouse/cc-trevize/commit/cbef40c60a79af0137d2dc819238b83948400932)      
     Details:     
     1.sort cost, and in V' or not.
       eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
@@ -52,7 +52,7 @@
     14         984      9900    
     15         0        0      
 
-### 0327.3      
+### 0327.3 [6993175](https://github.com/gloomymouse/cc-trevize/commit/699317543ffae8738f3f7aa566c331283ab03e35)      
     Details:     
     1.sort cost, and in V' or not.
       eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
