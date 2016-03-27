@@ -1,6 +1,87 @@
+### 0327.5      
+    Details:     
+    1.sort cost, and in V' or not.
+      eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
+      AdjList: 1->3->2->4
+    2.balance searching-time for each out-edge of start vex.  
+    3.update costSum each step. if costSum greater than the least totalCost, backward and stack pop.   
+      set the initial totalCost **1200**  
+      This function will start in the beginning.
+
+    Case_ID    Cost     Time            	 
+    1          4        1               	
+    2          16       1              	
+    3          31       1              	
+    4          62       1              	
+    5          56       30             	
+    6          157      9900            	
+    7          0        0       	
+    8          0        0       	
+    9          448      9900            	
+    10         0        0         
+    11         1168     9900    
+    12         575      9900    
+    13         0        0    
+    14         1109     9900    
+    15         0        0  
+
+### 0327.4      
+    Details:     
+    1.sort cost, and in V' or not.
+      eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
+      AdjList: 1->3->2->4
+    2.balance searching-time for each out-edge of start vex.  
+    3.update costSum each step. if costSum greater than the least totalCost, backward and stack pop.   
+      set the initial totalCost **1000**  
+      This function will start in the beginning.
+
+    Case_ID    Cost     Time            	 
+    1          4        1               	
+    2          16       1              	
+    3          31       1              	
+    4          62       1              	
+    5          56       30             	
+    6          157      9900            	
+    7          0        0       	
+    8          0        0       	
+    9          448      9900            	
+    10         0        0         
+    11         0        0       
+    12         575      9900    
+    13         0        0    
+    14         984      9900    
+    15         0        0      
+
+### 0327.3      
+    Details:     
+    1.sort cost, and in V' or not.
+      eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
+      AdjList: 1->3->2->4
+    2.balance searching-time for each out-edge of start vex.  
+    3.update costSum each step. if costSum greater than the least totalCost, backward and stack pop.    
+      This function will start after the first right route found.
+
+    Case_ID    Cost     Time            	 
+    1          4        1               	
+    2          16       1              	
+    3          31       1              	
+    4          62       1              	
+    5          56       30             	
+    6          157      9900            	
+    7          0        100000000       	
+    8          0        100000000       	
+    9          448      9900            	
+    10         0        100000000         
+    11         1168     9900    
+    12         575      9900    
+    13         0        100000000    
+    14         0        100000000    
+    15         0        100000000    
+
 ### 0322.1 [1cca19f](https://github.com/mofhu/cc-trevize/commit/1cca19f9538d4184b6b0f937c3724feb8539021b)     
     Details:  
-    sort cost, balance searching-time for each out-edge of start vex  
+    1.sort cost. 
+    2.balance searching-time for each out-edge of start vex.  
 
     Case_ID    Cost     Time            Case_Score	 
     1          4        1.0             100.0	
