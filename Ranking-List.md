@@ -1,3 +1,62 @@
+### 0330.4  commit soon     
+    Details:     
+    1.sort cost, and in V' or not.
+      eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
+      AdjList: 1->3->2->4   
+    2.multi-loop-2-layer DFS.
+      search 2 layer for n loops, to sort the adj-list.  
+      (n=2 seems to be better than n>2. But it does Not have too much difference with n=1 >_<)
+    3.balance searching-time for each out-edge of start vex.  
+    4.update costSum each step. if costSum greater than the least totalCost, backward and stack pop.   
+      set the initial totalCost **1200**  
+      This function will start in the beginning.
+
+    Case_ID    Cost     Time            	 
+    1          4        1               	
+    2          16       1              	
+    3          31       1              	
+    4          62       1              	
+    5          56       30             	
+    6          146      9900            	
+    7          257      9900       	
+    8          0        0       	
+    9          481      9900            	
+    10         0        0         
+    11         0        9900    
+    12         640      9900    
+    13         781      0    
+    14         1147     9900    
+    15         0        0  
+
+### 0330.1  commit soon     
+    Details:     
+    1.sort cost, and in V' or not.
+      eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
+      AdjList: 1->3->2->4   
+    2.2-layer DFS.
+      search 2 layer to sort the adj-list.  
+    3.balance searching-time for each out-edge of start vex.  
+    4.update costSum each step. if costSum greater than the least totalCost, backward and stack pop.   
+      set the initial totalCost **1200**  
+      This function will start in the beginning.
+
+    Case_ID    Cost     Time            	 
+    1          4        1               	
+    2          16       1              	
+    3          31       1              	
+    4          62       1              	
+    5          56       30             	
+    6          146      9900            	
+    7          257      9900       	
+    8          0        0       	
+    9          441      9900            	
+    10         0        0         
+    11         0        9900    
+    12         640      9900    
+    13         781      0    
+    14         1147     9900    
+    15         0        0  
+
 ### 0327.5 [86e84eb](https://github.com/gloomymouse/cc-trevize/commit/86e84eb9aa875066b1fccac8998ced85a802741c)      
     Details:     
     1.sort cost, and in V' or not.
