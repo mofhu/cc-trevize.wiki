@@ -1,4 +1,19 @@
-### 0330.4  [68c59c8](https://github.com/gloomymouse/cc-trevize/commit/68c59c8cb9778777f0c9b2ffd68e8f1888838995)     
+### 0401.12 (Score 65)  [3b51672](https://github.com/gloomymouse/cc-trevize/commit/3b51672425cd15201f3b83b62a7f029b85684b8e)     
+    Details:     
+    1.sort cost, and in V' or not.
+      eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
+      AdjList: 1->3->2->4   
+    2.multi-loop-2-layer DFS.
+      search 2 layer for n loops, to sort the adj-list.  
+      (n=2 seems to be better than n>2. But it does Not have too much difference with n=1 >_<)
+    3.Part 1: 3-layer BFS
+    4.balance searching-time for each BFS out-path .  
+    5.Part 2: DFS
+    6.update costSum each step. if costSum greater than the least totalCost, backward and stack pop.   
+      set the initial totalCost **1200**  
+      This function will start in the beginning.
+
+### 0330.4 (Score 60)  [68c59c8](https://github.com/gloomymouse/cc-trevize/commit/68c59c8cb9778777f0c9b2ffd68e8f1888838995)     
     Details:     
     1.sort cost, and in V' or not.
       eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
