@@ -1,4 +1,4 @@
-### 0330.4  commit soon     
+### 0330.4  [68c59c8](https://github.com/gloomymouse/cc-trevize/commit/68c59c8cb9778777f0c9b2ffd68e8f1888838995)     
     Details:     
     1.sort cost, and in V' or not.
       eg. 1: cost 2, in V'. 2: cost 5, not in V'. 3: cost 10, in V'. 4: cost 8, not in V'.   
