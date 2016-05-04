@@ -19,7 +19,7 @@
 在 RNDM2015 中也应用了此模型, 看上去可能是对的, 并可以彻底解决模型 Q 多次迭代速度慢的问题. 应该进一步测试.
 
 
-### [RNDM2015](/papers/RNDM2015-protected-path.pdf)
+### [RNDM2015](papers/RNDM2015.pdf)
 
 研究的是 protected path, 即有一条 backup 路径 q 的最短路径 p, p q 节点不相交(node-disjoint).
 
